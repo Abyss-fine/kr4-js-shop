@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Магазин компьютерных игр GameVault.">
+    <meta name="theme-color" content="#101012">
+    <title>Контакты — GameVault</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/shop.css">
+    <script type="module" src="js/main.js"></script>
+</head>
+
+<body data-page="contacts">
+    <a class="skip-link" href="#main">Перейти к основному содержимому</a>
+    <header class="site-header">
+        <div class="container header-inner"><a class="brand" href="index.html" aria-label="GameVault — на главную">GAME<span>VAULT</span></a><button type="button"
+                class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Открыть меню"><span
+                    class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></span><span
+                    class="menu-label">Меню</span></button>
+            <nav id="main-nav" class="site-nav" aria-label="Основная навигация">
+                <ul>
+                    <li><a class="site-nav__link" href="index.html">Главная</a></li>
+                    <li><a class="site-nav__link" href="catalog.html">Каталог</a></li>
+                    <li><a class="site-nav__link" href="cart.html">Корзина (<span data-cart-count>0</span>)</a></li>
+                    <li><a class="site-nav__link" href="order.html">Заявка</a></li>
+                    <li><a class="site-nav__link" href="contacts.html" aria-current="page">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main id="main" tabindex="-1">
+        <div class="container page-intro">
+            <p class="eyebrow">НА СВЯЗИ</p>
+            <h1>Контакты</h1>
+            <p>Здесь можно проверить форму обратной связи учебного магазина.</p>
+        </div>
+        <div class="container contacts-layout">
+            <section class="contacts-info" aria-labelledby="contacts-info-title">
+                <h2 id="contacts-info-title">О магазине</h2>
+                <p>GameVault — учебный магазин компьютерных игр. Выберите игру в каталоге и оформите демонстрационную заявку.
+                </p>
+                <dl class="contact-list">
+                    <div>
+                        <dt>Ассортимент</dt>
+                        <dd>Компьютерные игры</dd>
+                    </div>
+                    <div>
+                        <dt>Платформа</dt>
+                        <dd>ПК</dd>
+                    </div>
+                    <div>
+                        <dt>Формат</dt>
+                        <dd>Демонстрационная заявка без оплаты</dd>
+                    </div>
+                </dl>
+            </section>
+            <section class="form-panel" aria-labelledby="contact-form-title">
+                <h2 id="contact-form-title">Написать сообщение</h2>
+                <form id="contact-form" method="post">
+                    <div class="form-grid">
+                        <div class="field"><label for="contact-name">Имя</label><input type="text" id="contact-name"
+                                autocomplete="name" required minlength="2"></div>
+                        <div class="field"><label for="contact-email">Электронная почта</label><input type="email"
+                                id="contact-email" autocomplete="email" required></div>
+                        <div class="field field--wide"><label for="contact-subject">Тема</label><input type="text"
+                                id="contact-subject" required></div>
+                        <div class="field field--wide"><label for="contact-message">Сообщение</label><textarea
+                                id="contact-message" rows="5" required minlength="10"></textarea></div>
+                    </div>
+                    <div class="form-actions"><button class="button button--primary" type="submit">Проверить
+                            сообщение</button></div>
+                    <p id="contact-status" role="status" class="form-hint" aria-live="polite"></p>
+                </form>
+            </section>
+        </div>
+    </main>
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>© 2026 GameVault.</p><a href="contacts.html">Обратная связь</a>
+        </div>
+    </footer>
+</body>
+
+</html>

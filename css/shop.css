@@ -1,0 +1,120 @@
+[hidden] {
+    display: none !important;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1;
+}
+
+.stock {
+    color: var(--muted);
+    margin-bottom: .75rem;
+}
+
+.product-card__bottom {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+}
+
+.product-card__bottom > strong {
+    flex-basis: 100%;
+}
+
+.button:disabled {
+    opacity: .56;
+    cursor: default;
+}
+
+.shop-status {
+    color: #bfe7c6;
+    margin-block: .6rem 1rem;
+}
+
+.shop-status:empty,
+.field-error:empty {
+    display: none;
+}
+
+.field-error {
+    color: #ff9a9f;
+    font-size: .9rem;
+}
+
+[aria-invalid="true"] {
+    border-color: #ff9a9f !important;
+}
+
+.consent {
+    display: flex;
+    align-items: flex-start;
+    gap: .55rem;
+}
+
+.consent input {
+    margin-top: .35rem;
+}
+
+.game-specs {
+    display: grid;
+    grid-template-columns: max-content minmax(0, 1fr);
+    gap: .3rem 1rem;
+}
+
+.game-specs dt {
+    color: var(--muted);
+}
+
+.game-specs dd {
+    margin: 0;
+}
+
+.product-detail__image img {
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    width: 100%;
+}
+
+.cart-lines,
+.summary-items {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.cart-line {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: end;
+    gap: .65rem;
+    padding-block: .85rem;
+    border-bottom: 1px solid var(--line);
+}
+
+.cart-line select {
+    min-width: 5rem;
+}
+
+.cart-line .button {
+    justify-self: end;
+}
+
+.shop-panel {
+    margin-bottom: 3rem;
+}
+
+.empty-state {
+    margin-block: 1rem 2rem;
+}
+
+@media (min-width: 650px) {
+    .cart-line {
+        grid-template-columns: minmax(0, 1fr) auto minmax(4.5rem, auto) auto;
+        align-items: center;
+    }
+}

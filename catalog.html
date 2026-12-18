@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Магазин компьютерных игр GameVault.">
+    <meta name="theme-color" content="#101012">
+    <title>Каталог — GameVault</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/shop.css">
+    <script type="module" src="js/main.js"></script>
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Перейти к основному содержимому</a>
+    <header class="site-header">
+        <div class="container header-inner"><a class="brand" href="index.html" aria-label="GameVault — на главную">GAME<span>VAULT</span></a><button type="button"
+                class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Открыть меню"><span
+                    class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></span><span
+                    class="menu-label">Меню</span></button>
+            <nav id="main-nav" class="site-nav" aria-label="Основная навигация">
+                <ul>
+                    <li><a class="site-nav__link" href="index.html">Главная</a></li>
+                    <li><a class="site-nav__link" href="catalog.html" aria-current="page">Каталог</a></li>
+                    <li><a class="site-nav__link" href="cart.html">Корзина (<span data-cart-count>0</span>)</a></li>
+                    <li><a class="site-nav__link" href="order.html">Заявка</a></li>
+                    <li><a class="site-nav__link" href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main id="main" tabindex="-1">
+        <div class="container page-intro"><h1>Каталог игр</h1></div>
+        <div class="container catalog-layout">
+            <aside class="form-panel" aria-label="Фильтры каталога">
+                <form id="catalog-filters" class="filter-form" role="search">
+                    <div class="field"><label for="search-game">Название игры</label><input id="search-game" name="search" type="search" placeholder="Например, Control"></div>
+                    <div class="field"><label for="category-game">Жанр</label><select id="category-game" name="category"><option value="">Все жанры</option></select></div>
+                    <div class="field"><label for="sort-game">Сортировка</label><select id="sort-game" name="sort">
+                        <option value="">По умолчанию</option><option value="ascending">Сначала дешевле</option>
+                        <option value="descending">Сначала дороже</option><option value="title">По названию</option>
+                    </select></div>
+                    <button class="button button--ghost" type="reset">Сбросить фильтры</button>
+                </form>
+            </aside>
+            <section aria-labelledby="results-title">
+                <div class="catalog-results__top"><h2 id="results-title">Игры</h2><p id="results-count" role="status"></p></div>
+                <p id="shop-status" class="shop-status" role="status"></p>
+                <div id="catalog-grid" class="product-grid product-grid--catalog"></div>
+                <div id="empty-state" class="empty-state form-panel" hidden>
+                    <h3>Игры не найдены</h3><p>Попробуйте изменить запрос или сбросить фильтры.</p>
+                    <button id="empty-reset" class="button button--ghost" type="button">Показать все игры</button>
+                </div>
+            </section>
+        </div>
+    </main>
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>© 2026 GameVault.</p><a href="contacts.html">Обратная связь</a>
+        </div>
+    </footer>
+</body>
+</html>
